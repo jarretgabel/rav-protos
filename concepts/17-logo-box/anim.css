@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; }
 
 /* Hold animated elements hidden from the very first paint, until the motion script tags them */
-.anim:not(.tagged) :is(.hero h1, .hero-d, .hero .pill, .frame-cap, .ftr-sign, .statement > *, .press .cap, .grid-logos li, .paths-h, .paths-more, .pair-t, .lately-h, .tiles li, .lately-n, .ftr-grid > div, .ftr-base, .panel, .pair-i) { opacity: 0; }
+.anim:not(.tagged) :is(.hero-logo, .hero h1, .hero-d, .hero .pill, .frame-cap, .ftr-sign, .statement > *, .press .cap, .grid-logos li, .paths-h, .paths-more, .pair-t, .lately-h, .tiles li, .lately-n, .ftr-grid > div, .ftr-base, .panel, .pair-i) { opacity: 0; }
 
 /* Reveal on scroll: fade up with a touch of blur */
 .anim .rv { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(5px); transition: opacity 1.1s var(--ease-out), transform 1.3s var(--ease-out), filter 1.1s var(--ease-out); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
