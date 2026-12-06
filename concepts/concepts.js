@@ -2,6 +2,12 @@
 // Each concept belongs to a round; the hub groups concepts by round, newest round first.
 window.RAV_ROUNDS = [
   {
+    id: 5,
+    name: "The gateway",
+    date: "2026-12-05",
+    note: "After the Dec 3 call: Walnut & Glass, classier and simpler. The homepage only asks where you want to go: four paths with a mark, one line and one next step. Product photos and lists move to the sub-pages. Two fonts at a time, with a selector to compare four pairings (typewriter, classic serif, gallery serif, minimal sans) and three light palettes: Bone, Mist and Walnut.",
+  },
+  {
     id: 1,
     name: "Opening directions",
     date: "2026-11-16",
@@ -209,5 +215,31 @@ window.RAV_CONCEPTS = [
     swatches: ["#f4eee2", "#5a3820", "#d9a23c", "#5f6b34", "#c4532d"],
     status: "draft",
     updated: "2026-11-27",
+  },
+  {
+    id: "15",
+    round: 5,
+    slug: "15-walnut-and-glass-iii",
+    name: "Walnut & Glass III",
+    tagline: "The gateway. Pick a path, nothing else on the way.",
+    description:
+      "Walnut & Glass simplified into a choose-your-path homepage: logo and one line, press logos, then four paths (New & pre-owned, Listening Room, StereoBuyers, Smart Homes), each with a boxed name mark, a short description and one clear next step. A short family-run blurb with a welcome video slot, a few hand-picked posts. No product photos or prices, no moving parts, thin rules instead of frames. A type and colour selector compares Typewriter, Classic, Gallery and Minimal pairings in Bone, Mist and Walnut.",
+    tags: ["Gateway", "Two fonts", "Muted", "Font selector"],
+    swatches: ["#f7f3ec", "#1e1a16", "#6b4a32", "#f1f3f2", "#2f5e66"],
+    status: "draft",
+    updated: "2026-12-05",
+  },
+  {
+    id: "16",
+    round: 5,
+    slug: "16-owners-manual",
+    name: "Owner's Manual",
+    tagline: "Says what it is and stops. A 1960s owner's manual, as a website.",
+    description:
+      "A comparison for Walnut & Glass III, built on the same feedback but quieter. A title page with the RAV logo and one line, a single wide photograph of the room, press logos, then a contents page: four paths (The Shop, The Listening Room, StereoBuyers, Smart Homes) as index rows with a seal, one line, one action and a small plate. Warm near-white Paper or pale grey-green Sage, both light, thin type, hairlines, no accent colour and no motion. Type selector: Manual (Albert Sans Light + IBM Plex Mono), Typewriter, Serif.",
+    tags: ["Minimal", "Gateway", "Thin type", "Owner's manual"],
+    swatches: ["#f9f7f2", "#161514", "#7a766f", "#eceee7", "#1d241f"],
+    status: "draft",
+    updated: "2026-12-05",
   },
 ];
