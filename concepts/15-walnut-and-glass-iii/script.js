@@ -1,5 +1,6 @@
 (function () {
   var root = document.documentElement;
+  requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.add("ready"); }); });
 
   // Mobile drawer
   var menu = document.querySelector(".hdr-menu");

@@ -11,7 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600&family=Cormorant+Garamond:wght@500&family=Hanken+Grotesk:wght@400;600&family=Instrument+Serif&family=Instrument+Sans:wght@400;600&family=Inter+Tight:wght@200;300&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="anim.css" />
-  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+  <script>
+    // Before first paint: apply the chosen type and colour, and switch motion on, so nothing flashes or fades on load.
+    (function (r) {
+      var q = new URLSearchParams(location.search), opt = { type: ["typewriter","classic","gallery","minimal"], palette: ["bone","mist","walnut"] };
+      for (var k in opt) { var v = q.get(k); try { v = v || localStorage.getItem("rav15-" + k); } catch (e) {} if (opt[k].indexOf(v) > -1) r.setAttribute("data-" + k, v); }
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("anim");
+    })(document.documentElement);
+  </script>
 </head>
 <body>
 

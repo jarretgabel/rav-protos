@@ -20,6 +20,7 @@
   all(C.hoverImg).forEach(function (el) { el.classList.add("hov-img"); });
   all(C.hoverCard).forEach(function (el) { el.classList.add("hov"); });
   all(C.underline).forEach(function (el) { el.classList.add("uline"); });
+  root.classList.add("tagged");
 
   // Start the hero after the first paint so it actually animates
   requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.add("loaded"); }); });

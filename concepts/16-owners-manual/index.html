@@ -11,7 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@200;300;400;500&family=IBM+Plex+Mono:wght@400&family=Courier+Prime&family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="anim.css" />
-  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+  <script>
+    // Before first paint: apply the chosen type and colour, and switch motion on, so nothing flashes or fades on load.
+    (function (r) {
+      var q = new URLSearchParams(location.search), opt = { type: ["manual","typewriter","serif"], palette: ["sage","powder"] };
+      for (var k in opt) { var v = q.get(k); try { v = v || localStorage.getItem("rav16-" + k); } catch (e) {} if (opt[k].indexOf(v) > -1) r.setAttribute("data-" + k, v); }
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("anim");
+    })(document.documentElement);
+  </script>
 </head>
 <body>
 
@@ -206,7 +213,7 @@
     <fieldset>
       <legend>Colour</legend>
       <label><input type="radio" name="palette" value="sage" checked /><span class="sw sw-sage"></span><span>Sage</span></label>
-      <label><input type="radio" name="palette" value="clay" /><span class="sw sw-clay"></span><span>Clay</span></label>
+      <label><input type="radio" name="palette" value="powder" /><span class="sw sw-powder"></span><span>Powder</span></label>
     </fieldset>
     <p class="rc-note">Share a combination: the link updates as you pick.</p>
   </div>

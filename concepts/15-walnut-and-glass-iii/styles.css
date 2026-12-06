@@ -100,7 +100,7 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: auto; scroll-padding-top: var(--hdr); -webkit-font-smoothing: antialiased; }
-body { background: var(--bg); color: var(--ink); font-family: var(--text); font-weight: 400; font-size: 16.5px; line-height: 1.6; transition: background .3s, color .3s; }
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-weight: 400; font-size: 16.5px; line-height: 1.6; }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
@@ -255,3 +255,6 @@ h2 { font-size: calc(clamp(32px, 3.4vw, 54px) * var(--d-scale)); }
   .rc { left: 12px; right: 12px; width: auto; bottom: 12px; }
   .hdr-end .btn:not(.hdr-menu) { display: none; }
 }
+
+/* Colour changes ease only after the page has loaded */
+.ready body { transition: background .4s, color .4s; }
