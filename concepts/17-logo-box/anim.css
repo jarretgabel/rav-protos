@@ -1,0 +1,60 @@
+/* ---------- Motion: slow, soft, one direction (up). Off under prefers-reduced-motion. ---------- */
+:root { --ease-out: cubic-bezier(.16, 1, .3, 1); --ease-io: cubic-bezier(.65, 0, .35, 1); }
+html { scroll-behavior: smooth; }
+
+/* Hold animated elements hidden from the very first paint, until the motion script tags them */
+.anim:not(.tagged) :is(.hero h1, .hero-d, .hero .pill, .frame-cap, .ftr-sign, .statement > *, .press .cap, .grid-logos li, .paths-h, .paths-more, .pair-t, .lately-h, .tiles li, .lately-n, .ftr-grid > div, .ftr-base, .panel, .pair-i) { opacity: 0; }
+
+/* Reveal on scroll: fade up with a touch of blur */
+.anim .rv { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(5px); transition: opacity 1.1s var(--ease-out), transform 1.3s var(--ease-out), filter 1.1s var(--ease-out); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
+.anim .rv.in { opacity: 1; transform: none; filter: none; }
+
+/* Hero on load: a little further, a little slower */
+.anim .rv-hero { opacity: 0; transform: translate3d(0, 34px, 0); filter: blur(8px); transition: opacity 1.4s var(--ease-out), transform 1.6s var(--ease-out), filter 1.4s var(--ease-out); transition-delay: var(--d, 0ms); }
+.anim.loaded .rv-hero { opacity: 1; transform: none; filter: none; }
+
+/* Photographs: a wipe upward while the image settles from a slight zoom */
+/* Photographs: blur fade. The frame fades in from a soft blur while the photo settles from a slight zoom.
+   Layers are promoted for the whole life of the page, so nothing re-rasterises (flickers) when the motion ends. */
+.anim .rv-img { opacity: 0; filter: blur(18px); transition: opacity 1.4s var(--ease-out), filter 1.6s var(--ease-out); transition-delay: var(--d, 0ms); will-change: opacity, filter; }
+.anim .rv-img img { transform: scale(1.06); transition: transform 2.4s var(--ease-out); transition-delay: var(--d, 0ms); will-change: transform; backface-visibility: hidden; }
+.anim .rv-img.in { opacity: 1; filter: blur(0); }
+.anim .rv-img.in img { transform: scale(1); }
+
+/* Hairlines draw from left to right */
+.anim .rv-line { position: relative; border-bottom-color: transparent !important; }
+.anim .rv-line::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--line-c, var(--ink)); transform: scaleX(0); transform-origin: left; transition: transform 1.6s var(--ease-io); transition-delay: calc(var(--d, 0ms) + 150ms); }
+.anim .rv-line.in::after { transform: scaleX(1); }
+
+/* Header gains a soft shadow once you scroll */
+.hdr { transition: box-shadow .5s var(--ease-out), background .3s; }
+.scrolled .hdr { box-shadow: 0 10px 30px -18px rgba(0, 0, 0, .25); }
+
+/* Hover: photos breathe, arrows nudge, underlines redraw */
+.hov-img { overflow: hidden; }
+.hov-img img { transition: transform 1.6s var(--ease-out); }
+.hov:hover .hov-img img, .hov-img:hover img { transform: scale(1.035) !important; transition-delay: 0ms !important; }
+.go span, .arrow { display: inline-block; transition: transform .6s var(--ease-out); }
+.go:hover span { transform: translateX(6px); }
+.uline { border-bottom: 0 !important; padding-bottom: 3px; background: linear-gradient(currentColor, currentColor) left bottom / 100% 1px no-repeat; transition: background-size .7s var(--ease-io), color .3s, opacity .3s; }
+.uline:hover { animation: redraw .9s var(--ease-io); }
+@keyframes redraw { 0% { background-size: 100% 1px; background-position: right bottom; } 45% { background-size: 0 1px; background-position: right bottom; } 46% { background-position: left bottom; } 100% { background-size: 100% 1px; background-position: left bottom; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* The logo box draws itself: top, right, bottom, left; then the room fades in; then the words */
+.anim .fl { transition: transform 1.1s var(--ease-io); will-change: transform; }
+.anim .fl-t { transform: scaleX(0); transform-origin: left; }
+.anim .fl-r { transform: scaleY(0); transform-origin: top; transition-delay: .55s; }
+.anim .fl-b { transform: scaleX(0); transform-origin: right; transition-delay: 1.1s; }
+.anim .fl-l { transform: scaleY(0); transform-origin: bottom; transition-delay: 1.65s; }
+.anim.loaded .fl { transform: none; }
+.anim .frame-img { opacity: 0; filter: blur(16px); transition: opacity 1.6s var(--ease-out) .5s, filter 1.8s var(--ease-out) .5s; will-change: opacity, filter; }
+.anim .frame-img img { transform: scale(1.06); transition: transform 2.6s var(--ease-out) .5s; will-change: transform; }
+.anim.loaded .frame-img { opacity: 1; filter: blur(0); }
+.anim.loaded .frame-img img { transform: none; }
+.anim .hero .rv-hero { transition-delay: calc(var(--d, 0ms) + 1.1s); }
+@media (prefers-reduced-motion: reduce) { .fl, .frame-img, .frame-img img { transform: none !important; opacity: 1 !important; filter: none !important; } }

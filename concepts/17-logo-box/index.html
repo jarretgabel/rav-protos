@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-type="soft" data-palette="walnut">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resolution Audio Video: hi-fi, a listening room and smart homes. Brooklyn</title>
+  <meta name="description" content="Resolution Audio Video sells new and pre-owned hi-fi, runs a listening room at the Brooklyn Navy Yard, buys gear through StereoBuyers, and designs smart homes across New York." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Three pairings for the selector, two families each -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300,100;9..144,400,100&family=Geist:wght@400;500&family=Courier+Prime&family=Inter+Tight:wght@200;300&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="anim.css" />
+  <script>
+    // Before first paint: apply the chosen type and colour, and switch motion on, so nothing flashes or fades on load.
+    (function (r) {
+      var q = new URLSearchParams(location.search), opt = { type: ["soft","typewriter","minimal"], palette: ["walnut","red","ink"] };
+      for (var k in opt) { var v = q.get(k); try { v = v || localStorage.getItem("rav17-" + k); } catch (e) {} if (opt[k].indexOf(v) > -1) r.setAttribute("data-" + k, v); }
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("anim");
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+
+
+<header class="hdr">
+  <a href="#top" class="hdr-logo" aria-label="Resolution Audio Video home"><img src="img/logo.png" alt="" /></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#paths">New &amp; pre-owned</a>
+    <a href="#paths">Listening room</a>
+    <a href="#paths">Sell your gear</a>
+    <a href="#paths">Smart homes</a>
+  </nav>
+  <a href="#visit" class="pill pill-sm hdr-book">Book a listen</a>
+  <button class="hdr-menu" aria-expanded="false" aria-controls="drawer">Menu</button>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="Mobile">
+    <a href="#paths">New &amp; pre-owned</a>
+    <a href="#paths">Listening room</a>
+    <a href="#paths">Sell your gear</a>
+    <a href="#paths">Smart homes</a>
+  </nav>
+  <p class="cap">Building 77 · Brooklyn Navy Yard · <a href="tel:17187888362">718 788 8362</a></p>
+</div>
+
+<main>
+
+  <!-- 1. The logo box, at full scale: a ruled frame around the room, with the caption set beneath like the logo's -->
+  <section class="hero" id="top">
+    <div class="frame">
+      <span class="fl fl-t" aria-hidden="true"></span><span class="fl fl-r" aria-hidden="true"></span><span class="fl fl-b" aria-hidden="true"></span><span class="fl fl-l" aria-hidden="true"></span>
+      <div class="frame-img"><img src="img/hero-room.jpg" alt="The listening room at Building 77: walnut speakers and tube amplifiers beside a stone wall." /></div>
+      <div class="hero-copy">
+        <h1>Hear the difference.</h1>
+        <p class="hero-d">Hi-fi, new and pre-owned. A listening room in Brooklyn. Smart homes across New York.</p>
+        <a href="#visit" class="pill pill-light">Book a listen</a>
+      </div>
+    </div>
+    <p class="frame-cap"><span>Resolution Audio Video</span><span>Building 77 · Brooklyn Navy Yard · Since 2009</span></p>
+  </section>
+
+  <!-- 2. Statement -->
+  <section class="statement">
+    <span class="tick" aria-hidden="true"></span>
+    <p>Music should move you. Bring a record you know by heart, hear it on a few systems, and decide for yourself. We curate and guide. If you don’t hear the difference, don’t buy it. <span class="chk">[CHECK copy with Adam]</span></p>
+  </section>
+
+  <!-- 3. Credibility: press logos in a grid (stand-ins until we have the logo files) -->
+  <section class="press" aria-labelledby="press-h">
+    <h2 id="press-h" class="cap">As featured in</h2>
+    <ul class="grid-logos">
+      <li><a href="#"><span class="pm pm-ad">Architectural Digest</span></a></li>
+      <li><a href="#"><span class="pm pm-wsj">The Wall Street Journal.</span></a></li>
+      <li><a href="#"><span class="pm pm-nyt">The New York Times</span></a></li>
+      <li><a href="#"><span class="pm pm-elle">ELLE DECOR</span></a></li>
+      <li><a href="#"><span class="pm pm-st">Stereophile</span></a></li>
+    </ul>
+  </section>
+
+  <!-- 4. The gateway: four full-height photo panels, edge to edge -->
+  <section class="paths" id="paths" aria-labelledby="paths-h">
+    <h2 id="paths-h" class="paths-h">Where would you like to start?</h2>
+    <div class="panels">
+      <a href="#" class="panel">
+        <img src="img/detail-amps.jpg" alt="" />
+        <span class="panel-k cap">New &amp; pre-owned</span>
+        <span class="panel-b"><b>The Shop</b><i>Heritage brands, and pre-owned pieces tested on our bench.</i><u>Shop hi-fi <span class="arrow">→</span></u></span>
+      </a>
+      <a href="#visit" class="panel">
+        <img src="img/hero-room.jpg" alt="" />
+        <span class="panel-k cap">Building 77 · By appointment</span>
+        <span class="panel-b"><b>The Listening Room</b><i>Bring a record you love and let your ears decide.</i><u>Book a time <span class="arrow">→</span></u></span>
+      </a>
+      <a href="#" class="panel">
+        <img src="img/records-tubes.jpg" alt="" />
+        <span class="panel-k cap">Sell or trade</span>
+        <span class="panel-b"><b>StereoBuyers</b><i>Our sister company. A straight offer, or more in trade.</i><u>Get an offer <span class="arrow">→</span></u></span>
+      </a>
+      <a href="#" class="panel">
+        <img src="img/home-loft.jpg" alt="" />
+        <span class="panel-k cap">Design &amp; installation</span>
+        <span class="panel-b"><b>Smart Homes</b><i>Sound, picture, lighting and shades for New York homes.</i><u>See our work <span class="arrow">→</span></u></span>
+      </a>
+    </div>
+    <p class="paths-more"><a href="#" class="pill">Every brand we carry</a></p>
+  </section>
+
+  <!-- 5. Who we are -->
+  <section class="statement">
+    <span class="tick" aria-hidden="true"></span>
+    <p>We’re a small, family-run team in Brooklyn. We’ve been selling hi-fi since the late ’90s and designing homes since 2009, and we keep it small on purpose, so you always get us. <span class="chk">[CHECK copy with Adam]</span></p>
+    <p class="pills"><a href="#" class="pill">Our story</a><a href="#" class="pill">Meet Adam</a></p>
+  </section>
+
+  <!-- 6. A pair of images, edge to edge: the welcome video and the room -->
+  <section class="pair">
+    <a href="#" class="pair-i">
+      <img src="img/adam.jpg" alt="" loading="lazy" />
+      <span class="pair-t"><b>Welcome</b><i class="cap">Adam in the listening room · video placeholder</i></span>
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5 L19 12 L8 19 Z"/></svg></span>
+    </a>
+    <a href="#visit" class="pair-i">
+      <img src="img/nagra-wall.jpg" alt="" loading="lazy" />
+      <span class="pair-t"><b>Building 77</b><i class="cap">Brooklyn Navy Yard</i></span>
+    </a>
+  </section>
+
+  <!-- 7. Lately: hand-picked posts, managed in the app -->
+  <section class="lately" aria-labelledby="lately-h">
+    <h2 id="lately-h" class="lately-h">Lately</h2>
+    <ul class="tiles">
+      <li><a href="#"><img src="img/archive.jpg" alt="" loading="lazy" /><span class="cap">Instagram</span></a></li>
+      <li><a href="#"><img src="img/seat.jpg" alt="" loading="lazy" /><span class="cap">YouTube</span></a></li>
+      <li><a href="#"><img src="img/res-laight.jpg" alt="" loading="lazy" /><span class="cap">Instagram</span></a></li>
+      <li><a href="#"><img src="img/proj-ues.jpg" alt="" loading="lazy" /><span class="cap">YouTube</span></a></li>
+    </ul>
+    <p class="cap lately-n">Hand-picked from Instagram and YouTube · placeholders</p>
+  </section>
+
+  <!-- 8. Visit -->
+  <section class="statement visit" id="visit">
+    <span class="tick" aria-hidden="true"></span>
+    <h2>Come listen.</h2>
+    <p>63 Flushing Avenue, Building 77, Suite 502, Brooklyn Navy Yard.<br />Tue–Sat, 11 to 7, by appointment <span class="chk">[CHECK]</span> · <a href="tel:17187888362">718 788 8362</a></p>
+    <p class="pills"><a href="tel:17187888362" class="pill pill-solid">Book a listen</a></p>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-grid">
+    <div><p class="cap">Visit</p><p>63 Flushing Avenue<br />Building 77, Suite 502<br />Brooklyn Navy Yard<br /><a href="tel:17187888362">718 788 8362</a></p></div>
+    <div><p class="cap">Shop</p><p><a href="#">New</a><br /><a href="#">Pre-owned</a><br /><a href="#">Brands we carry</a></p></div>
+    <div><p class="cap">Listen &amp; sell</p><p><a href="#visit">Book the room</a><br /><a href="#">StereoBuyers</a></p></div>
+    <div><p class="cap">Smart homes</p><p><a href="#">Our work</a><br /><a href="#">For architects &amp; designers</a></p></div>
+    <div><p class="cap">About</p><p><a href="#">Our story</a><br /><a href="#">Meet Adam</a><br /><a href="#">Press</a></p></div>
+  </div>
+  <div class="ftr-sign"><img src="img/logo.png" alt="Resolution Audio Video" /></div>
+  <p class="ftr-base cap"><span>© 2026 Resolution Audio Video NYC</span><span><a href="https://www.instagram.com/resolutionavbrooklyn/">Instagram</a> · <a href="https://www.youtube.com/@resolutionavbrooklyn">YouTube</a></span><a href="../../index.html">All concepts</a></p>
+</footer>
+
+<!-- Review controls: not part of the site -->
+<aside class="rc" aria-label="Review controls">
+  <button class="rc-toggle" aria-expanded="false" aria-controls="rc-panel">Type &amp; colour</button>
+  <div class="rc-panel" id="rc-panel" hidden>
+    <fieldset>
+      <legend>Type</legend>
+      <label><input type="radio" name="type" value="soft" checked /><span>Soft serif</span><small>Fraunces Light + Geist</small></label>
+      <label><input type="radio" name="type" value="typewriter" /><span>Typewriter</span><small>Courier Prime + Geist</small></label>
+      <label><input type="radio" name="type" value="minimal" /><span>Minimal</span><small>Inter Tight Thin + Inter</small></label>
+    </fieldset>
+    <fieldset>
+      <legend>Colour</legend>
+      <label><input type="radio" name="palette" value="walnut" checked /><span class="sw sw-walnut"></span><span>Walnut</span></label>
+      <label><input type="radio" name="palette" value="red" /><span class="sw sw-red"></span><span>RCA red</span></label>
+      <label><input type="radio" name="palette" value="ink" /><span class="sw sw-ink"></span><span>Ink</span></label>
+    </fieldset>
+    <p class="rc-note">Colour sets the frame and accents; the page stays light. The link updates as you pick.</p>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+<script>window.RAV_ANIM = {
+    hero: ".hero h1, .hero-d, .hero .pill, .frame-cap",
+    reveal: ".ftr-sign, .statement > *, .press .cap, .grid-logos li, .paths-h, .paths-more, .pair-t, .lately-h, .tiles li, .lately-n, .ftr-grid > div, .ftr-base",
+    images: ".panel, .pair-i",
+    underline: ".ftr-grid a"
+  };</script>
+<script src="anim.js"></script>
+</body>
+</html>

@@ -242,4 +242,17 @@ window.RAV_CONCEPTS = [
     status: "draft",
     updated: "2026-12-05",
   },
+  {
+    id: "17",
+    round: 5,
+    slug: "17-logo-box",
+    name: "Logo Box",
+    tagline: "The RAV logo box at full scale, framing the room.",
+    description:
+      "Editorial pacing after unveilsound.com, with an identity taken from RAV's own logo and always light. The hero is the logo box at full scale: a ruled frame that draws itself around the listening room, with the caption set beneath it the way Resolution A/V sits under the logo. Short centered statements, press logos in a grid, the four paths as full-height photo panels side by side, a welcome-video and Building 77 image pair, hand-picked posts, and a light footer signed with the logo. Fraunces Light + Geist by default; the colour selector switches the frame and accents between walnut, RCA red and ink.",
+    tags: ["Gateway", "Logo box", "Light", "Editorial"],
+    swatches: ["#f6f1e8", "#5a3820", "#c0412a", "#1f1a16", "#ece5d8"],
+    status: "draft",
+    updated: "2026-12-05",
+  },
 ];
