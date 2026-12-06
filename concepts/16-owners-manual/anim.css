@@ -11,10 +11,12 @@ html { scroll-behavior: smooth; }
 .anim.loaded .rv-hero { opacity: 1; transform: none; filter: none; }
 
 /* Photographs: a wipe upward while the image settles from a slight zoom */
-/* The frame stays in place (so it can be seen coming into view); the photo inside wipes up and settles */
-.anim .rv-img { overflow: hidden; }
-.anim .rv-img img { clip-path: inset(100% 0 0 0); transform: scale(1.14); transition: clip-path 1.5s var(--ease-io), transform 2.2s var(--ease-out), filter .3s; transition-delay: var(--d, 0ms); }
-.anim .rv-img.in img { clip-path: inset(0 0 0 0); transform: scale(1); }
+/* Photographs: develop. Each plate fades in pale and grey, then slowly comes up to full colour and contrast,
+   like a print in the tray. Same filter functions at both ends so the browser interpolates smoothly.
+   Layers are promoted for the whole life of the page, so nothing re-rasterises (flickers) when the motion ends. */
+.anim .rv-img { opacity: 0; filter: grayscale(1) brightness(1.28) contrast(.8); transition: opacity 1.2s var(--ease-out), filter 2.6s var(--ease-io); transition-delay: var(--d, 0ms); will-change: opacity, filter; }
+.anim .rv-img img { will-change: transform; backface-visibility: hidden; }
+.anim .rv-img.in { opacity: 1; filter: grayscale(0) brightness(1) contrast(1); }
 
 /* Hairlines draw from left to right */
 .anim .rv-line { position: relative; border-bottom-color: transparent !important; }
@@ -27,7 +29,7 @@ html { scroll-behavior: smooth; }
 
 /* Hover: photos breathe, arrows nudge, underlines redraw */
 .hov-img { overflow: hidden; }
-.hov-img img { transition: transform 1.6s var(--ease-out), filter .6s; }
+.hov-img img { transition: transform 1.6s var(--ease-out); }
 .hov:hover .hov-img img, .hov-img:hover img { transform: scale(1.035) !important; transition-delay: 0ms !important; }
 .go span, .arrow { display: inline-block; transition: transform .6s var(--ease-out); }
 .go:hover span { transform: translateX(6px); }

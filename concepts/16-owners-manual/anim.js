@@ -32,11 +32,6 @@
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
   targets.forEach(function (el) { io.observe(el); });
 
-  // Clear the image hold once revealed, so hover zoom isn't delayed
-  all(".rv-img").forEach(function (el) {
-    el.addEventListener("transitionend", function (ev) { if (ev.propertyName === "clip-path") el.style.setProperty("--d", "0ms"); }, true);
-  });
-
   // Header shadow after scrolling
   var onScroll = function () { root.classList.toggle("scrolled", window.scrollY > 8); };
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();

@@ -236,9 +236,9 @@ window.RAV_CONCEPTS = [
     name: "Owner's Manual",
     tagline: "Says what it is and stops. A 1960s owner's manual, as a website.",
     description:
-      "A comparison for Walnut & Glass III, built on the same feedback but quieter. A title page with the RAV logo and one line, a single wide photograph of the room, press logos, then a contents page: four paths (The Shop, The Listening Room, StereoBuyers, Smart Homes) as index rows with a seal, one line, one action and a small plate. Warm near-white Paper or pale grey-green Sage, both light, thin type, hairlines, no accent colour and no motion. Type selector: Manual (Albert Sans Light + IBM Plex Mono), Typewriter, Serif.",
+      "A comparison for Walnut & Glass III, built on the same feedback but quieter. A title page with the RAV logo and one line, a single wide photograph of the room, press logos, then a contents page: four paths (The Shop, The Listening Room, StereoBuyers, Smart Homes) as index rows with a seal, one line, one action and a small plate. Pale grey-green Sage or warm Clay, both light, thin type, hairlines, no accent colour and no motion. Type selector: Manual (Albert Sans Light + IBM Plex Mono), Typewriter, Serif.",
     tags: ["Minimal", "Gateway", "Thin type", "Owner's manual"],
-    swatches: ["#f9f7f2", "#161514", "#7a766f", "#eceee7", "#1d241f"],
+    swatches: ["#eceee7", "#1d241f", "#6b736b", "#eddccc", "#2a1c14"],
     status: "draft",
     updated: "2026-12-05",
   },

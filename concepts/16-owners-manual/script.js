@@ -15,7 +15,7 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
 
   // Review controls: type pairing and palette. Read from ?type=&palette=, then saved choice.
-  var OPTIONS = { type: ["manual", "typewriter", "serif"], palette: ["paper", "sage"] };
+  var OPTIONS = { type: ["manual", "typewriter", "serif"], palette: ["sage", "clay"] };
   var params = new URLSearchParams(location.search);
   function saved(k) { try { return localStorage.getItem("rav16-" + k); } catch (e) { return null; } }
   function save(k, v) { try { localStorage.setItem("rav16-" + k, v); } catch (e) {} }
