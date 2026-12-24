@@ -1,0 +1,31 @@
+.rav{max-width:960px;background:#eceee7;color:#1d241f;font-family:'Albert Sans','Helvetica Neue','Segoe UI',Arial,sans-serif;font-weight:300}
+.rav h1,.rav h2,.rav h3{font-weight:200;letter-spacing:-.025em}
+.rav .head{display:block;text-align:center;padding:0 0 16px}
+.rav .mark{display:inline-block;border:1px solid #1d241f;padding:9px 26px;margin-bottom:6px}
+.rav .brand{font-weight:200;font-size:30px;letter-spacing:-.02em}
+.rav .by,.rav .label,.rav .nav,.rav .foot,.rav .ph span{font-family:'IBM Plex Mono','Courier New',Courier,monospace;font-size:13px;color:#5f675f}
+.rav .label{display:block}
+.rav .nav{justify-content:center;border-top:1px solid #1d241f;border-bottom:1px solid #1d241f}
+.rav h1{font-size:44px;text-align:center;margin:26px auto 22px;max-width:18em}
+.rav h2{font-size:34px}
+.rav h3{font-size:22px;font-weight:300}
+.rav .cols{display:block}
+.rav .hero{height:440px}
+.rav .side .panel img{max-height:380px;object-fit:contain}
+.rav .intro{max-width:36em;margin:36px auto 0;font-size:18px}
+.rav .ph{background:#e2e5dc}
+.rav .sec{border-top:1px solid #1d241f}
+.rav .asis{border:1px solid #1d241f}
+.rav .table td{border-bottom:1px solid #d0d4c9}
+.rav .table td:first-child{font-family:'IBM Plex Mono','Courier New',Courier,monospace;font-size:13px;color:#5f675f;padding-top:14px}
+.rav .side{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 40px;width:100%;margin-top:44px;padding-top:32px;border-top:1px solid #1d241f}
+.rav .panel{width:calc(50% - 20px);border-bottom:1px solid #d0d4c9}
+.rav .solid{background:#1d241f;color:#eceee7}
+.rav .url{font-weight:200;font-size:30px;border-bottom:1px solid #5f675f}
+.rav .foot{border-top:1px solid #1d241f;text-align:center}
+@media (max-width:860px){
+.rav h1{font-size:34px;margin:30px auto 24px}
+.rav .hero{height:auto}
+.rav .side{display:block}
+.rav .panel{width:100%}
+}

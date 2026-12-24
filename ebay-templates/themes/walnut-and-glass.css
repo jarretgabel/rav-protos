@@ -1,0 +1,18 @@
+.rav{background:#f7f3ec;color:#1e1a16;font-family:'Libre Franklin','Helvetica Neue',Helvetica,Arial,sans-serif}
+.rav h1,.rav h2,.rav h3,.rav .brand,.rav .url{font-family:'Courier Prime','Courier New',Courier,monospace;font-weight:700;letter-spacing:-.03em}
+.rav .head{background:#3b2819;color:#efe6d6;padding:18px 22px}
+.rav .mark{border:1px solid #efe6d6;padding:10px 18px 9px}
+.rav .brand{text-transform:uppercase;font-size:23px}
+.rav .by,.rav .label{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.rav .nav{border-bottom:1px solid #d9d2c6;font-weight:600}
+.rav .sec{border-top:1px solid #d9d2c6}
+.rav h2{color:#6b4a32}
+.rav .ph{background:#efe9de;color:#6e665c}
+.rav .asis{background:#3b2819;color:#efe6d6}
+.rav .asis h2{color:#efe6d6}
+.rav .table td{border-bottom:1px solid #ded7cb}
+.rav .table td:first-child{color:#6b4a32;font-weight:600}
+.rav .panel{border-bottom:1px solid #d9d2c6}
+.rav .solid{background:#3b2819;color:#efe6d6}
+.rav .url{border-bottom:1px solid #7a6450}
+.rav .foot{border-top:1px solid #1e1a16}

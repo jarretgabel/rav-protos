@@ -1,0 +1,55 @@
+/* Structure shared by all themes. Themes set colour, type and layout. */
+.rav,.rav *{box-sizing:border-box}
+.rav{max-width:1160px;margin:0 auto;padding:24px 40px 40px;font-size:17px;line-height:1.6;text-align:left}
+.rav p{margin:0 0 14px}
+.rav a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.rav h1,.rav h2,.rav h3{margin:0 0 16px;line-height:1.15;overflow-wrap:break-word}
+.rav h1{font-size:38px;margin:24px 0 20px}
+.rav h2{font-size:27px}
+.rav h3{font-size:20px;margin-bottom:10px}
+.rav .head{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.rav .brand{font-size:27px;line-height:1.15}
+.rav .by,.rav .label{font-size:14px}
+.rav .label{white-space:nowrap}
+.rav .nav{display:flex;flex-wrap:wrap;gap:0 28px;font-size:15px}
+.rav .nav a{text-decoration:none;padding:9px 0}
+.rav .cols{display:flex;align-items:flex-start;gap:48px}
+.rav .main{flex:1 1 0;min-width:0}
+.rav .side{flex:0 0 290px;width:290px}
+.rav .sec{margin-top:44px;padding-top:26px}
+/* Photos are always shown whole (contain), never cropped */
+.rav .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.rav .ph span{position:absolute;top:50%;left:0;right:0;margin-top:-13px;text-align:center}
+.rav .ph img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain}
+.rav .hero{aspect-ratio:auto;height:430px}
+.rav .grid{display:flex;flex-wrap:wrap;gap:16px}
+.rav .grid .ph{flex:0 0 calc(50% - 8px)}
+.rav .intro{margin-top:28px}
+.rav img[src$="-LINK"]{display:none}
+.rav .asis{padding:22px 26px 10px;margin:28px 0 0}
+.rav .table{width:100%;border-collapse:collapse;font-family:inherit;font-size:16px;color:inherit}
+.rav .table td{padding:12px 16px 12px 0;border:0;vertical-align:top;text-align:left}
+.rav .table td:first-child{width:33%}
+.rav .table p{margin:0 0 6px}
+.rav .table font{color:inherit}
+.rav .panel{padding:0 0 26px;margin:0 0 26px}
+.rav .panel p{font-size:15px;margin:0 0 10px}
+.rav .panel img{display:block;width:100%;height:auto;margin:0 0 16px}
+.rav .panel.buy{padding:0;border:0}
+.rav .panel.buy img{margin:0}
+.rav .solid{padding:22px}
+.rav .url{font-size:23px;line-height:1.2;margin:0 0 12px;padding-bottom:12px}
+.rav .foot{margin-top:44px;padding-top:18px;font-size:15px}
+.rav .foot a{display:inline-block;margin:0 26px 8px 0}
+@media (max-width:860px){
+.rav{padding:22px 18px 30px}
+.rav h1{font-size:29px;margin:24px 0 20px}
+.rav h2{font-size:23px}
+.rav .label{display:none}
+.rav .nav{gap:0 20px}
+.rav .cols{display:block}
+.rav .side{width:100%;margin-top:40px}
+.rav .hero{height:auto;aspect-ratio:4/3}
+.rav .grid .ph{flex-basis:100%}
+.rav .table td:first-child{width:38%}
+}

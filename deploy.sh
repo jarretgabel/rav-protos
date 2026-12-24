@@ -34,8 +34,8 @@ URL=$(out URL)
 $AWS s3 sync . "s3://$BUCKET" --delete \
   --exclude "*" \
   --include "index.html" --include "robots.txt" \
-  --include "assets/*" --include "concepts/*" \
-  --exclude "*.DS_Store"
+  --include "assets/*" --include "concepts/*" --include "ebay-templates/*" \
+  --exclude "*.DS_Store" --exclude "*.py" --exclude "ebay-templates/skeleton.html"
 
 $AWS cloudfront create-invalidation --distribution-id "$DIST" --paths "/*" --query "Invalidation.Id" --output text >/dev/null
 
