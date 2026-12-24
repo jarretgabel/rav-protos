@@ -7,8 +7,8 @@ ROOT = pathlib.Path(__file__).parent
 THEMES = {
     "walnut-and-glass": "Walnut & Glass",
     "owners-manual": "Owner's Manual",
-    "powder-plate": "Powder Plate",
-    "walnut-after-dark": "Walnut After Dark",
+    "gallery-white": "Gallery White",
+    "logo-box": "Logo Box",
 }
 # Preview-only photos. The real template keeps the *-LINK placeholders.
 SAMPLES = {

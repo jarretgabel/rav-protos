@@ -1,0 +1,18 @@
+/* Gallery White: near-white, black ink, serif headings */
+.rav{--ink:#141414;--muted:#6a6a68;--line:#e2e1dd;--mat:#f1f0ec;--block:#141414;--block-ink:#fbfbf9;background:#fbfbf9;color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:300}
+.rav h1,.rav h2,.rav h3,.rav .brand{font-family:'Cormorant Garamond',Garamond,'Palatino Linotype',Palatino,Georgia,serif;font-weight:400;letter-spacing:0}
+.rav h1{font-size:46px}
+.rav h2{font-size:32px}
+.rav h3{font-size:22px}
+.rav .head{display:block;text-align:center}
+.rav .mark{display:inline-block;padding:11px 34px 12px;margin-bottom:8px}
+.rav .brand{font-size:32px}
+.rav .label{display:none}
+.rav h1{text-align:center;margin:34px auto 30px}
+.rav .foot{text-align:center}
+@media (max-width:860px){
+.rav h1{font-size:34px}
+.rav h2{font-size:27px}
+.rav .brand{font-size:25px}
+.rav .mark{padding:10px 16px}
+}

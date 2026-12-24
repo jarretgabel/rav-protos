@@ -1,0 +1,8 @@
+/* Logo Box: the rectangle around the logo repeated on every section heading */
+.rav{--ink:#201d1a;--muted:#696259;--line:#d8d2c8;--mat:#e9e5de;--block:#201d1a;--block-ink:#f3f0ea;background:#f3f0ea;color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:300}
+.rav .brand,.rav h2,.rav .panel h3{text-transform:uppercase;font-weight:400;letter-spacing:.14em}
+.rav .brand{font-size:20px}
+.rav h1{font-weight:300;letter-spacing:-.015em}
+.rav h2{display:inline-block;border:1px solid var(--ink);padding:8px 16px;font-size:13px}
+.rav .panel h3{font-size:12px;line-height:1.8;margin-bottom:12px}
+.rav .mark{border-width:2px}
