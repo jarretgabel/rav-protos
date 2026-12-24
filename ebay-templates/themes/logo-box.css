@@ -1,21 +1,22 @@
-/* Logo Box: mid-century record sleeve. The photo sits on an ochre panel with slanted bars
-   cut at the angle of the RAV lettering; the logo's rectangle frames the details table */
-.rav{--bg:#f5f0e6;--ink:#1f1b17;--muted:#665e54;--line:#d9d1c2;--mat:#ebe3d3;--ochre:#dda63a;--rust:#b8472a;--olive:#5d6236;font-family:'Avenir Next',Avenir,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+/* Logo Box: midnight and steel. The photo sits on a midnight panel with tonal steel bars and one
+   thin amber line, cut at the angle of the RAV lettering; the logo's rectangle frames the details table */
+.rav{--bg:#f6f7f7;--ink:#111a20;--muted:#59646b;--line:#d8dddf;--mat:#e7ebec;--night:#0f202b;--steel:#1b3a4a;--steel2:#2d5a6e;--ice:#a9bfc8;--amber:#e9a24a;font-family:'Avenir Next',Avenir,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
 .rav h1,.rav h2,.rav h3,.rav .brand{font-family:Futura,'Century Gothic','Avenir Next','Segoe UI',Arial,sans-serif;font-weight:500}
 .rav h1{letter-spacing:-.02em}
 .rav h2{font-size:23px;letter-spacing:-.01em}
 .rav h3{font-size:17px}
 .rav .brand{font-size:21px}
-.rav .hero{padding:26px;background:linear-gradient(108deg,transparent 66%,var(--rust) 66.1%,var(--rust) 76%,transparent 76.1%,transparent 79%,var(--olive) 79.1%,var(--olive) 89%,transparent 89.1%) var(--ochre)}
+.rav .hero{padding:26px;background:linear-gradient(110deg,transparent 63%,#17323f 63.1%,var(--steel) 75%,transparent 75.1%,transparent 76.5%,var(--steel) 76.6%,var(--steel2) 88.5%,transparent 88.6%,transparent 90%,var(--amber) 90.1%,var(--amber) 90.5%,transparent 90.6%) var(--night)}
 .rav .hero img{max-height:424px}
 .rav .hero img+span{height:424px}
-.rav .main .sec{border:2px solid var(--ink)}
-.rav .main .sec h2{margin:0;padding:12px 24px;background:var(--rust);color:#fff}
+.rav .main .sec{border:1px solid var(--night)}
+.rav .main .sec h2{margin:0;padding:12px 24px;background:var(--night);color:#fff}
 .rav .table{border:0}
 .rav .table td:first-child{padding-left:24px}
-.rav .panel.buy{border:0;background:var(--ochre)}
-.rav .buy .url,.rav .buy p{color:var(--ink)}
-.rav .pol,.rav .about{border-top:2px solid var(--ink)}
+.rav .panel.buy{border:0;background:var(--night);color:#fff}
+.rav .buy .url{color:var(--amber)}
+.rav .buy p{color:var(--ice)}
+.rav .pol,.rav .about{border-top:1px solid var(--ink)}
 @media (min-width:861px){
 /* photo panel across the full width, sidebar starts beside the description */
 .rav .main{display:contents}
@@ -27,7 +28,7 @@
 }
 @media (max-width:860px){
 .rav .brand{font-size:17px}
-.rav .hero{padding:12px 12px 34px;background:linear-gradient(108deg,transparent 52%,var(--rust) 52.3%,var(--rust) 66%,transparent 66.3%,transparent 70%,var(--olive) 70.3%,var(--olive) 84%,transparent 84.3%) var(--ochre)}
+.rav .hero{padding:12px 12px 34px;background:linear-gradient(110deg,transparent 46%,#17323f 46.1%,var(--steel) 62%,transparent 62.1%,transparent 64%,var(--steel) 64.1%,var(--steel2) 80%,transparent 80.1%,transparent 82%,var(--amber) 82.1%,var(--amber) 83%,transparent 83.1%) var(--night)}
 .rav .table td:first-child{padding-left:16px}
 .rav .main .sec h2{padding:10px 16px}
 }
