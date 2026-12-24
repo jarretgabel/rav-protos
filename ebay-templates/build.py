@@ -12,9 +12,10 @@ THEMES = {
 }
 # Preview-only photos. The real template keeps the *-LINK placeholders.
 SAMPLES = {
-    "MAIN-PHOTO-LINK": "records-tubes", "PHOTO-1-LINK": "nagra-wall", "PHOTO-2-LINK": "seat",
+    "MAIN-PHOTO-LINK": "records-tubes", "PHOTO-1-LINK": "seat", "PHOTO-2-LINK": "nagra-wall",
     "PHOTO-3-LINK": "res-laight", "PHOTO-4-LINK": "archive",
     "OWNER-PHOTO-LINK": "adam", "GEAR-PHOTO-LINK": "detail-amps",
+    "LOGO-LINK": "logo.png",
 }
 
 def minify(css):
@@ -29,7 +30,7 @@ for slug, name in THEMES.items():
     template = skeleton.replace("{{THEME}}", name).replace("{{CSS}}", css)
     preview = template
     for key, photo in SAMPLES.items():
-        preview = preview.replace(f'src="{key}"', f'src="../img/{photo}.jpg"')
+        preview = preview.replace(f'src="{key}"', f'src="../img/{photo if "." in photo else photo + ".jpg"}"')
     preview = (
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         f'<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{name}: eBay template concept</title>\n'

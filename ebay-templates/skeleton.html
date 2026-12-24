@@ -3,7 +3,7 @@
   eBay listing template: {{THEME}}. Paste into the description with "Show HTML code" on.
   For each listing, edit only the numbered sections 1 to 5.
   Do not add phone numbers, email or social handles: eBay does not allow them.
-  Before first use, set OWNER-PHOTO-LINK and GEAR-PHOTO-LINK (side panels) to hosted https links.
+  Before first use, set LOGO-LINK (header), OWNER-PHOTO-LINK (About us) and GEAR-PHOTO-LINK (side panel) to hosted https links.
 ============================================================= -->
 <style type="text/css">{{CSS}}</style>
 
@@ -11,8 +11,11 @@
 
   <div class="head">
     <div class="mark">
-      <div class="brand">High-End Audio Auctions</div>
-      <div class="by">by Resolution Audio Video, Brooklyn</div>
+      <img src="LOGO-LINK" alt="Resolution A/V">
+      <div>
+        <div class="brand">High-End Audio Auctions</div>
+        <div class="by">by Resolution Audio Video, Brooklyn</div>
+      </div>
     </div>
     <div class="label">On eBay since 2000</div>
   </div>
@@ -27,14 +30,15 @@
     <a href="https://www.ebay.com/sch/i.html?_ssn=highendaudioauctions&amp;_nkw=cable" target="_blank">Cables</a>
   </div>
 
-  <!-- 1. TITLE -->
-  <h1>Brand, model and product type</h1>
-
   <div class="cols">
+
+    <!-- 1. TITLE -->
+    <h1>Brand, model and product type</h1>
+
     <div class="main">
 
       <!-- 2. MAIN PHOTO: replace MAIN-PHOTO-LINK with the photo's https link -->
-      <div class="ph hero"><span>Main photo</span><img src="MAIN-PHOTO-LINK" alt=""></div>
+      <div class="ph hero"><img src="MAIN-PHOTO-LINK" alt=""><span>Main photo</span></div>
 
       <!-- AS-IS NOTICE: hidden by default. For as-is items only, delete this line and the "END AS-IS" line.
       <div class="asis">
@@ -67,14 +71,18 @@
         <!-- paste table above here -->
       </div>
 
+    </div>
+
+    <div class="rest">
+
       <!-- 5. MORE PHOTOS: one line per photo. Add or delete lines as needed. -->
       <div class="sec">
         <h2>Photos</h2>
         <div class="grid">
-          <div class="ph"><span>Photo 1</span><img src="PHOTO-1-LINK" alt=""></div>
-          <div class="ph"><span>Photo 2</span><img src="PHOTO-2-LINK" alt=""></div>
-          <div class="ph"><span>Photo 3</span><img src="PHOTO-3-LINK" alt=""></div>
-          <div class="ph"><span>Photo 4</span><img src="PHOTO-4-LINK" alt=""></div>
+          <div class="ph"><img src="PHOTO-1-LINK" alt=""><span>Photo 1</span></div>
+          <div class="ph"><img src="PHOTO-2-LINK" alt=""><span>Photo 2</span></div>
+          <div class="ph"><img src="PHOTO-3-LINK" alt=""><span>Photo 3</span></div>
+          <div class="ph"><img src="PHOTO-4-LINK" alt=""><span>Photo 4</span></div>
         </div>
       </div>
 
@@ -89,21 +97,24 @@
 
       <div class="sec about">
         <h2>About us</h2>
-        <p>We've been buying, selling and trading the world's finest high-end audio for more than 25 years. One day it's a $5 accessory, the next it's a million-dollar reference system. Both get the same exceptional service, "bombproof" packaging, and expert shipping and support, anywhere in the world. That's why customers have trusted us for decades, and why they come to us for the rare and unusual.</p>
-        <p>You may know us as High-End Audio Auctions, our name on eBay. Our company is Resolution Audio Video, based in Brooklyn and also known as Resolution AV or RAV. You'll now see both names on our listings. The team, the expertise and the care behind them haven't changed.</p>
-        <p>Vintage hi-fi is only part of what we do. We represent many of the finest new audio brands, design and install luxury smart home systems, and offer a full range of services for serious music lovers, collectors and homeowners. In short, we can do it all.</p>
-        <p>To everyone who has bought from us over the years: thank you. We look forward to earning your business for many years to come.</p>
+        <div class="owner">
+          <img src="OWNER-PHOTO-LINK" alt="">
+          <div>
+            <h3>Adam Wexler, Owner</h3>
+            <p>"Our decades of experience in the hi-fi industry and online marketplace has established us as a trusted source for all your audiophile needs."</p>
+          </div>
+        </div>
+        <div class="story">
+          <p>We've been buying, selling and trading the world's finest high-end audio for more than 25 years. One day it's a $5 accessory, the next it's a million-dollar reference system. Both get the same exceptional service, "bombproof" packaging, and expert shipping and support, anywhere in the world. That's why customers have trusted us for decades, and why they come to us for the rare and unusual.</p>
+          <p>You may know us as High-End Audio Auctions, our name on eBay. Our company is Resolution Audio Video, based in Brooklyn and also known as Resolution AV or RAV. You'll now see both names on our listings. The team, the expertise and the care behind them haven't changed.</p>
+          <p>Vintage hi-fi is only part of what we do. We represent many of the finest new audio brands, design and install luxury smart home systems, and offer a full range of services for serious music lovers, collectors and homeowners. In short, we can do it all.</p>
+          <p>To everyone who has bought from us over the years: thank you. We look forward to earning your business for many years to come.</p>
+        </div>
       </div>
 
     </div>
 
     <div class="side">
-
-      <div class="panel">
-        <img src="OWNER-PHOTO-LINK" alt="">
-        <h3>Adam Wexler, Owner</h3>
-        <p>"Our decades of experience in the hi-fi industry and online marketplace has established us as a trusted source for all your audiophile needs."</p>
-      </div>
 
       <div class="panel">
         <h3>Come listen in Brooklyn</h3>

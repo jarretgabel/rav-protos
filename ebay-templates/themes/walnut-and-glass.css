@@ -1,6 +1,13 @@
-/* Walnut & Glass III: bone, walnut used sparingly, typewriter headings */
-.rav{--ink:#1e1a16;--muted:#6e665c;--line:#ddd6ca;--mat:#efe9de;--block:#3b2819;--block-ink:#f7f3ec;background:#f7f3ec;color:var(--ink);font-family:'Libre Franklin','Helvetica Neue',Helvetica,Arial,sans-serif}
-.rav h1,.rav h2,.rav h3,.rav .brand{font-family:'Courier Prime',Courier,'Courier New',monospace;font-weight:400;letter-spacing:-.04em}
-.rav .brand{text-transform:uppercase;font-weight:700;letter-spacing:-.02em}
-.rav .mark{border-color:#6b4a32}
-.rav .brand,.rav h2{color:#6b4a32}
+/* Walnut & Glass III: bone, walnut used sparingly. Typewriter for the title and boxed labels only */
+.rav{--bg:#f7f3ec;--ink:#1e1a16;--muted:#6e665c;--line:#ddd6ca;--mat:#efe9de;font-family:'Libre Franklin','Helvetica Neue',Helvetica,Arial,sans-serif}
+.rav h1,.rav h2,.rav .brand{font-family:'Courier Prime',Courier,'Courier New',monospace;letter-spacing:-.03em}
+/* the hairline stroke keeps Courier New from looking thin on Windows */
+.rav h1{font-weight:400;-webkit-text-stroke:.35px}
+.rav .brand{text-transform:uppercase;font-weight:700;color:#6b4a32}
+.rav h2{display:table;border:1px solid var(--ink);padding:9px 16px 7px;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:0}
+.rav .pol h2,.rav .about h2{justify-self:start}
+.rav .asis h2{border:0;padding:0}
+.rav h3{font-size:16px;font-weight:600}
+@media (max-width:860px){
+.rav h2{font-size:16px}
+}

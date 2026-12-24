@@ -1,8 +1,33 @@
-/* Logo Box: the rectangle around the logo repeated on every section heading */
-.rav{--ink:#201d1a;--muted:#696259;--line:#d8d2c8;--mat:#e9e5de;--block:#201d1a;--block-ink:#f3f0ea;background:#f3f0ea;color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:300}
-.rav .brand,.rav h2,.rav .panel h3{text-transform:uppercase;font-weight:400;letter-spacing:.14em}
-.rav .brand{font-size:20px}
-.rav h1{font-weight:300;letter-spacing:-.015em}
-.rav h2{display:inline-block;border:1px solid var(--ink);padding:8px 16px;font-size:13px}
-.rav .panel h3{font-size:12px;line-height:1.8;margin-bottom:12px}
-.rav .mark{border-width:2px}
+/* Logo Box: mid-century record sleeve. The photo sits on an ochre panel with slanted bars
+   cut at the angle of the RAV lettering; the logo's rectangle frames the details table */
+.rav{--bg:#f5f0e6;--ink:#1f1b17;--muted:#665e54;--line:#d9d1c2;--mat:#ebe3d3;--ochre:#dda63a;--rust:#b8472a;--olive:#5d6236;font-family:'Avenir Next',Avenir,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.rav h1,.rav h2,.rav h3,.rav .brand{font-family:Futura,'Century Gothic','Avenir Next','Segoe UI',Arial,sans-serif;font-weight:500}
+.rav h1{letter-spacing:-.02em}
+.rav h2{font-size:23px;letter-spacing:-.01em}
+.rav h3{font-size:17px}
+.rav .brand{font-size:21px}
+.rav .hero{padding:26px;background:linear-gradient(108deg,transparent 66%,var(--rust) 66.1%,var(--rust) 76%,transparent 76.1%,transparent 79%,var(--olive) 79.1%,var(--olive) 89%,transparent 89.1%) var(--ochre)}
+.rav .hero img{max-height:424px}
+.rav .hero img+span{height:424px}
+.rav .main .sec{border:2px solid var(--ink)}
+.rav .main .sec h2{margin:0;padding:12px 24px;background:var(--rust);color:#fff}
+.rav .table{border:0}
+.rav .table td:first-child{padding-left:24px}
+.rav .panel.buy{border:0;background:var(--ochre)}
+.rav .buy .url,.rav .buy p{color:var(--ink)}
+.rav .pol,.rav .about{border-top:2px solid var(--ink)}
+@media (min-width:861px){
+/* photo panel across the full width, sidebar starts beside the description */
+.rav .main{display:contents}
+.rav .hero{grid-column:1/-1}
+.rav .main>*{grid-column:1}
+.rav .main>.hero{grid-column:1/-1}
+.rav .side{grid-row:3/9;margin-top:34px}
+.rav .rest{grid-row:9}
+}
+@media (max-width:860px){
+.rav .brand{font-size:17px}
+.rav .hero{padding:12px 12px 34px;background:linear-gradient(108deg,transparent 52%,var(--rust) 52.3%,var(--rust) 66%,transparent 66.3%,transparent 70%,var(--olive) 70.3%,var(--olive) 84%,transparent 84.3%) var(--ochre)}
+.rav .table td:first-child{padding-left:16px}
+.rav .main .sec h2{padding:10px 16px}
+}
