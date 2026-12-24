@@ -1,34 +1,51 @@
-/* Logo Box: midnight and steel. The photo sits on a midnight panel with tonal steel bars and one
-   thin amber line, cut at the angle of the RAV lettering; the logo's rectangle frames the details table */
-.rav{--bg:#f6f7f7;--ink:#111a20;--muted:#59646b;--line:#d8dddf;--mat:#e7ebec;--night:#0f202b;--steel:#1b3a4a;--steel2:#2d5a6e;--ice:#a9bfc8;--amber:#e9a24a;font-family:'Avenir Next',Avenir,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
-.rav h1,.rav h2,.rav h3,.rav .brand{font-family:Futura,'Century Gothic','Avenir Next','Segoe UI',Arial,sans-serif;font-weight:500}
-.rav h1{letter-spacing:-.02em}
-.rav h2{font-size:23px;letter-spacing:-.01em}
-.rav h3{font-size:17px}
-.rav .brand{font-size:21px}
-.rav .hero{padding:26px;background:linear-gradient(110deg,transparent 63%,#17323f 63.1%,var(--steel) 75%,transparent 75.1%,transparent 76.5%,var(--steel) 76.6%,var(--steel2) 88.5%,transparent 88.6%,transparent 90%,var(--amber) 90.1%,var(--amber) 90.5%,transparent 90.6%) var(--night)}
-.rav .hero img{max-height:424px}
-.rav .hero img+span{height:424px}
-.rav .main .sec{border:1px solid var(--night)}
-.rav .main .sec h2{margin:0;padding:12px 24px;background:var(--night);color:#fff}
+/* Logo Box: the thin outline around the RAV logo becomes the whole page. One ruled frame split
+   into cells, photos running right to the lines, large tight type, black on white */
+.rav{--bg:#fff;--ink:#111;--muted:#666;--line:#dcdcda;--mat:#f3f3f1;--pad:36px;padding:0;border:1px solid var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+.rav h1,.rav h2,.rav h3,.rav .brand{font-weight:500}
+.rav h1{margin:0;padding:52px var(--pad) 48px;font-size:54px;line-height:1.04;letter-spacing:-.035em}
+.rav h2{font-size:26px;letter-spacing:-.022em}
+.rav h3{font-size:17px;letter-spacing:-.01em}
+.rav .brand{font-size:19px;letter-spacing:-.015em}
+.rav .head{padding:24px var(--pad)}
+.rav .nav{padding:4px var(--pad);border-color:var(--ink)}
+.rav .cols{gap:0;align-items:stretch}
+.rav .main{border-top:1px solid var(--ink)}
+.rav .hero img{margin:0 auto;max-height:640px}
+.rav .hero img+span{width:100%;height:auto}
+.rav .intro{max-width:none;margin:0;padding:var(--pad);border-top:1px solid var(--ink);font-size:20px;line-height:1.5;letter-spacing:-.01em}
+.rav .asis{margin:0;padding:28px var(--pad);border:0;border-top:1px solid var(--ink)}
+.rav .sec{margin:0;padding:var(--pad);border-top:1px solid var(--ink)}
 .rav .table{border:0}
-.rav .table td:first-child{padding-left:24px}
-.rav .panel.buy{border:0;background:var(--night);color:#fff}
-.rav .buy .url{color:var(--amber)}
-.rav .buy p{color:var(--ice)}
-.rav .pol,.rav .about{border-top:1px solid var(--ink)}
+.rav .side{border-top:1px solid var(--ink)}
+.rav .panel{margin:0;padding:28px;border-bottom:1px solid var(--ink)}
+.rav .panel:last-child{padding-bottom:28px}
+.rav .panel.buy{border:0;border-bottom:1px solid var(--ink)}
+.rav .solid{padding:24px 28px 28px}
+.rav .foot{margin:0;padding:20px var(--pad) 14px}
 @media (min-width:861px){
-/* photo panel across the full width, sidebar starts beside the description */
-.rav .main{display:contents}
-.rav .hero{grid-column:1/-1}
-.rav .main>*{grid-column:1}
-.rav .main>.hero{grid-column:1/-1}
-.rav .side{grid-row:3/9;margin-top:34px}
-.rav .rest{grid-row:9}
+.rav .side{border-left:1px solid var(--ink)}
+/* photos two across in equal cells, whole, divided by the same lines */
+.rav .rest .sec:first-child{padding:0}
+.rav .rest .sec:first-child h2{margin:0;padding:28px var(--pad)}
+.rav .grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.rav .grid .ph{position:relative;aspect-ratio:4/3;border-top:1px solid var(--ink)}
+.rav .grid .ph:nth-child(even){border-left:1px solid var(--ink)}
+.rav .grid img,.rav .grid img+span{position:absolute;top:0;left:0;width:100%;height:100%;object-position:50% 50%}
+.rav .pol{padding:0;gap:0}
+.rav .pol h2{margin:0;padding:28px var(--pad);border-bottom:1px solid var(--ink)}
+.rav .pol p{padding:28px 24px 36px 28px;border-left:1px solid var(--ink)}
+.rav .pol h2+p{padding-left:var(--pad);border-left:0}
+.rav .about{grid-template-columns:280px minmax(0,1fr)}
 }
 @media (max-width:860px){
-.rav .brand{font-size:17px}
-.rav .hero{padding:12px 12px 34px;background:linear-gradient(110deg,transparent 46%,#17323f 46.1%,var(--steel) 62%,transparent 62.1%,transparent 64%,var(--steel) 64.1%,var(--steel2) 80%,transparent 80.1%,transparent 82%,var(--amber) 82.1%,var(--amber) 83%,transparent 83.1%) var(--night)}
-.rav .table td:first-child{padding-left:16px}
-.rav .main .sec h2{padding:10px 16px}
+.rav{--pad:18px;padding:0}
+.rav h1{margin:0;padding:26px var(--pad) 24px;font-size:32px}
+.rav h2{font-size:22px}
+.rav .head{padding:16px var(--pad)}
+.rav .brand{font-size:16px}
+.rav .nav{padding:6px var(--pad)}
+.rav .intro{font-size:18px}
+.rav .side{margin:0;padding:0}
+.rav .panel,.rav .solid{padding:22px var(--pad)}
+.rav .panel:last-child{border:0}
 }
