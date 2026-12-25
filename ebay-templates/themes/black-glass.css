@@ -1,0 +1,103 @@
+/* Black Glass: after the black glass faceplates on classic hi-fi. Black header and title, the main
+   photo edge to edge, white content in horizontal columns (no sidebar), and a black About us band */
+.rav{--bg:#fff;--ink:#0b0b0c;--muted:#6a6a6e;--line:#dededf;--mat:#f1f1f2;--black:#000;--pad:64px;--soft:#a3a3a8;padding:0 var(--pad);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.rav h1,.rav h2,.rav h3,.rav .brand{font-weight:500}
+.rav h2{font-size:34px;line-height:1.1;letter-spacing:-.03em;margin-bottom:30px}
+.rav h3{font-size:19px;line-height:1.25;letter-spacing:-.015em;margin-bottom:10px}
+/* bleed: run a block to the page edges */
+.rav .head,.rav .nav,.rav h1,.rav .hero,.rav .rest .sec:first-child,.rav .buy,.rav .about,.rav .foot{margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1)}
+.rav .head,.rav .nav,.rav h1,.rav .hero,.rav .about,.rav .foot{background:var(--black);color:#fff}
+.rav .head{padding:30px var(--pad)}
+.rav .mark img{width:92px;filter:invert(1);mix-blend-mode:screen}
+.rav .brand{font-size:17px;letter-spacing:-.01em}
+.rav .by{font-size:12px;color:var(--soft)}
+.rav .label{display:none}
+.rav .nav{padding:0 var(--pad) 8px;border:0;font-size:13px;color:#d3d3d6}
+.rav .cols{display:flex;flex-direction:column}
+.rav .main,.rav .rest,.rav .side{display:contents}
+.rav .cols>*,.rav .main>*,.rav .rest>*,.rav .side>*{order:9}
+.rav .cols>h1{order:1;margin-top:0;margin-bottom:0;padding:72px var(--pad) 60px;font-size:clamp(46px,6.2vw,76px);line-height:1.02;letter-spacing:-.036em;text-wrap:balance}
+.rav .hero{order:2}
+.rav .asis{order:3}
+.rav .intro{order:4}
+.rav .main .sec{order:5}
+.rav .side .panel{order:6}
+.rav .rest .sec:first-child{order:7}
+.rav .side .buy{order:8}
+.rav .rest .about{order:10}
+.rav .hero img{width:100%;max-height:885px;object-fit:contain}
+.rav .hero img+span{width:100%;height:auto;background:#17171a;color:var(--soft)}
+.rav .asis{margin:56px 0 0;padding:26px 30px}
+.rav .intro{max-width:31em;margin:72px 0 0;font-size:25px;line-height:1.45;letter-spacing:-.018em}
+.rav .sec{margin-top:88px}
+.rav .table{display:block;border:0}
+.rav .panel,.rav .panel:last-child{margin:0;padding:0;border:0}
+.rav .side .panel.buy{margin:88px calc(var(--pad)*-1) 0;border:0;background:var(--mat)}
+.rav .rest .sec:first-child h2{padding:0 var(--pad)}
+.rav .grid .ph{break-inside:avoid;margin-bottom:6px}
+.rav .grid img{width:100%;height:auto}
+.rav .grid img+span{width:100%;height:auto}
+.rav .pol{padding:0;border:0}
+.rav .about{margin-top:96px;padding:88px var(--pad);border:0}
+.rav .about .owner h3{font-size:14px;font-weight:400;letter-spacing:0;color:var(--soft)}
+.rav .about .owner p{font-size:36px;line-height:1.18;letter-spacing:-.03em;color:#fff}
+.rav .about .story{color:#c4c4c8;font-size:16px}
+.rav .foot{margin-top:0;padding:24px var(--pad) 34px;border-top:1px solid #29292c;font-size:13px;color:#d3d3d6}
+@media (min-width:861px){
+.rav .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 40px}
+.rav .cols>h1,.rav .hero,.rav .asis,.rav .intro,.rav .sec,.rav .buy{grid-column:1/-1}
+/* details table as a two-column spec sheet */
+.rav .table tbody{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.rav .table tr{display:grid;grid-template-columns:38% minmax(0,1fr);border-top:1px solid var(--line)}
+.rav .table td,.rav .table td:first-child{width:auto;padding:15px 16px 15px 0;border:0}
+/* packing, listening room, since 2000, new arrivals: four across */
+.rav .side .panel:not(.buy){margin-top:80px;padding-top:22px;border-top:1px solid var(--ink)}
+/* two columns of photos, edge to edge, each at its own shape */
+.rav .grid{display:block;columns:2;column-gap:6px}
+.rav .panel.buy{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.rav .buy img{height:400px;object-fit:cover}
+.rav .solid{padding:48px 64px}
+.rav .buy h3{font-size:34px;line-height:1.08;letter-spacing:-.032em;margin-bottom:16px}
+.rav .buy p{font-size:16px}
+.rav .pol{gap:0 40px}
+.rav .about{grid-template-columns:300px minmax(0,1fr);gap:0 72px;align-items:center}
+.rav .about h2{margin-bottom:44px}
+.rav .about .owner{display:contents}
+.rav .about .owner img{grid-column:1;grid-row:2/4;width:300px;margin:0}
+.rav .about .owner>div{grid-column:2;grid-row:2;align-self:end}
+.rav .about .story{grid-column:2;grid-row:3;align-self:start;margin-top:30px;max-width:38em}
+}
+@media (min-width:1080px){
+/* header on one line */
+.rav{position:relative}
+.rav .nav{position:absolute;right:var(--pad);top:36px;gap:0 24px;margin:0;padding:0;background:none}
+}
+@media (max-width:860px){
+.rav{--pad:20px;padding:0 var(--pad)}
+.rav h2{font-size:27px;margin-bottom:18px}
+.rav .head{padding:18px var(--pad) 12px}
+.rav .mark img{width:76px}
+.rav .brand{font-size:16px}
+.rav .nav{padding:0 var(--pad)}
+.rav .cols{display:flex}
+.rav .cols>h1{padding:34px var(--pad) 28px;font-size:37px;line-height:1.04;letter-spacing:-.038em}
+.rav .asis{margin-top:28px;padding:20px}
+.rav .intro{margin-top:32px;font-size:20px}
+.rav .sec{margin-top:52px}
+.rav .table tbody{display:block}
+.rav .table tr{display:flex;border-top:1px solid var(--line)}
+.rav .table td{flex:1;border:0}
+.rav .table td:first-child{flex:0 0 38%}
+.rav .side .panel:not(.buy){margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.rav .side .panel:first-child{margin-top:44px;border-color:var(--ink)}
+.rav .grid{gap:4px}
+.rav .grid .ph{width:100%;margin:0}
+.rav .side .panel.buy{margin-top:52px}
+.rav .solid{padding:28px var(--pad) 32px}
+.rav .buy h3{font-size:24px}
+.rav .about{margin-top:52px;padding:48px var(--pad)}
+.rav .about .owner{display:block}
+.rav .about .owner img{width:150px;margin-bottom:22px}
+.rav .about .owner p{font-size:25px}
+.rav .foot{padding:20px var(--pad) 26px}
+}
