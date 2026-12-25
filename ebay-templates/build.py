@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Builds each theme's template.html (paste into eBay) and index.html (preview with sample photos)
-from skeleton.html + base.css + themes/<slug>.css. Run: python3 build.py"""
+from skeleton.html + base.css + themes/<slug>.css. Run: python3 build.py
+This always builds the latest round. Before starting a new round, copy the built theme folders into
+round-<n>/ (change ../img/ to ../../img/ in each index.html) and move their cards in index.html to
+a section for that round, so every round stays viewable as it was sent."""
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).parent
 THEMES = {
     "walnut-and-glass": "Walnut & Glass",
-    "owners-manual": "Owner's Manual",
     "gallery-white": "Gallery White",
     "logo-box": "Logo Box",
+    "silver-face": "Silver Face",
 }
 # Preview-only photos. The real template keeps the *-LINK placeholders.
 SAMPLES = {

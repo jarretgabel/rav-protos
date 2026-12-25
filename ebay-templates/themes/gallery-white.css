@@ -26,7 +26,7 @@
 .rav .owner>div{max-width:760px}
 .rav .owner h3{font-size:17px;margin-bottom:12px}
 .rav .owner img{width:160px;margin:0}
-.rav .story{grid-column:1/-1;max-width:none;columns:2;column-gap:56px;font-size:15px}
+.rav .story{grid-column:1/-1}
 .rav .foot{margin-top:0;border-top:0;padding-top:28px}
 }
 @media (max-width:860px){

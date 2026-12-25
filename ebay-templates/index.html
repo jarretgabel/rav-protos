@@ -3,14 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>eBay listing templates: four concepts</title>
+<title>eBay listing templates</title>
 <style>
   body { margin:0; padding:32px 20px 64px; background:#f4f2ee; color:#1e1a16; font:16px/1.55 'Helvetica Neue',Helvetica,Arial,sans-serif; }
-  header { max-width:1200px; margin:0 auto 28px; }
+  header, .round { max-width:1200px; margin:0 auto 28px; }
+  header p { margin:0 0 8px; }
+  section { margin-top:40px; padding-top:28px; border-top:1px solid #1e1a16; }
+  .round p { margin:0 0 6px; }
+  .round .date { color:#6e665c; }
+  .round ol { margin:0 0 10px; padding-left:22px; }
   h1 { font-size:28px; margin:0 0 8px; }
   ul { list-style:none; margin:0 auto; padding:0; max-width:1200px; display:flex; flex-wrap:wrap; justify-content:center; gap:40px 40px; }
   .card { width:580px; }
-  h2 { font-size:20px; margin:0 0 4px; }
+  h2 { font-size:24px; margin:0 0 2px; }
+  h2 span, .new { margin-left:8px; font-size:14px; font-weight:400; color:#6e665c; }
+  h3 { font-size:20px; margin:0 0 4px; }
   .card p { margin:0 0 8px; min-height:25px; }
   .card p:first-of-type { min-height:50px; }
   a { color:inherit; }
@@ -25,34 +32,96 @@
 </head>
 <body>
 <header>
-  <h1>eBay listing templates: four concepts</h1>
-  <p>Same content and sections in each; only the design differs. Photos are samples from the website concepts, and the title, description and table are placeholders. Open a page to see it at full size, or narrow the window to see the phone layout.</p>
+  <h1>eBay listing templates</h1>
+  <p>Grouped by round, newest first. Same content and sections in each; only the design differs. Photos are samples from the website concepts, and the title, description and table are placeholders. Open a page to see it at full size, or narrow the window to see the phone layout.</p>
+  <nav><a href="#round-2">Round 2</a> · <a href="#round-1">Round 1</a></nav>
 </header>
+<section id="round-2">
+<div class="round">
+  <h2>Round 2 <span>Latest</span></h2>
+  <p class="date">Dec 25, 2026 · 4 concepts</p>
+  <p>Changes from Adam's feedback on Round 1:</p>
+  <ol>
+    <li>Owner's Manual is out. Silver Face is new in its place.</li>
+    <li>The side column now opens with a note about our foam packing system.</li>
+    <li>About us, at the bottom, now uses the shorter wording from the original HEAA listing.</li>
+  </ol>
+  <p>Each preview shows the whole page, down to About us.</p>
+</div>
 <ul>
     <li class="card">
-      <h2>1. Walnut &amp; Glass</h2>
+      <h3>1. Walnut &amp; Glass</h3>
       <p>From the Walnut &amp; Glass III concept: warm off-white, walnut accents, typewriter title and boxed section labels.</p>
       <p><a href="walnut-and-glass/">Open full page</a> · <a href="walnut-and-glass/template.html">Blank template</a></p>
-      <a class="frame" href="walnut-and-glass/" tabindex="-1" aria-hidden="true"><iframe src="walnut-and-glass/" title="" scrolling="no" loading="lazy" tabindex="-1"></iframe></a>
+      <a class="frame whole" href="walnut-and-glass/" tabindex="-1" aria-hidden="true"><iframe src="walnut-and-glass/" title="" scrolling="no" tabindex="-1"></iframe></a>
     </li>
     <li class="card">
-      <h2>2. Owner's Manual</h2>
-      <p>From the Owner's Manual concept: sage, thin type, monospace labels, headings in the margin like a printed manual. One column, no sidebar.</p>
-      <p><a href="owners-manual/">Open full page</a> · <a href="owners-manual/template.html">Blank template</a></p>
-      <a class="frame" href="owners-manual/" tabindex="-1" aria-hidden="true"><iframe src="owners-manual/" title="" scrolling="no" loading="lazy" tabindex="-1"></iframe></a>
-    </li>
-    <li class="card">
-      <h2>3. Gallery White</h2>
+      <h3>2. Gallery White</h3>
       <p>Like an exhibition catalog: a large serif title across the top, a big photo below it and Adam's quote as a feature.</p>
       <p><a href="gallery-white/">Open full page</a> · <a href="gallery-white/template.html">Blank template</a></p>
-      <a class="frame" href="gallery-white/" tabindex="-1" aria-hidden="true"><iframe src="gallery-white/" title="" scrolling="no" loading="lazy" tabindex="-1"></iframe></a>
+      <a class="frame whole" href="gallery-white/" tabindex="-1" aria-hidden="true"><iframe src="gallery-white/" title="" scrolling="no" tabindex="-1"></iframe></a>
     </li>
     <li class="card">
-      <h2>4. Logo Box</h2>
+      <h3>3. Logo Box</h3>
       <p>The thin outline around the RAV logo, used for the whole page: black on white, ruled into cells, with a large title and photos running right to the lines.</p>
       <p><a href="logo-box/">Open full page</a> · <a href="logo-box/template.html">Blank template</a></p>
-      <a class="frame" href="logo-box/" tabindex="-1" aria-hidden="true"><iframe src="logo-box/" title="" scrolling="no" loading="lazy" tabindex="-1"></iframe></a>
+      <a class="frame whole" href="logo-box/" tabindex="-1" aria-hidden="true"><iframe src="logo-box/" title="" scrolling="no" tabindex="-1"></iframe></a>
+    </li>
+    <li class="card">
+      <h3>4. Silver Face <span class="new">New</span></h3>
+      <p>After classic silver-face hi-fi: a pale silver page with white panels stacked like components, a centered title and the main photo on a full-width panel.</p>
+      <p><a href="silver-face/">Open full page</a> · <a href="silver-face/template.html">Blank template</a></p>
+      <a class="frame whole" href="silver-face/" tabindex="-1" aria-hidden="true"><iframe src="silver-face/" title="" scrolling="no" tabindex="-1"></iframe></a>
     </li>
 </ul>
+</section>
+<section id="round-1">
+<div class="round">
+  <h2>Round 1</h2>
+  <p class="date">Dec 24, 2026 · 4 concepts</p>
+  <p>The first set, kept as it was sent. These previews show the top of each page.</p>
+</div>
+<ul>
+    <li class="card">
+      <h3>1. Walnut &amp; Glass</h3>
+      <p>From the Walnut &amp; Glass III concept: warm off-white, walnut accents, typewriter title and boxed section labels.</p>
+      <p><a href="round-1/walnut-and-glass/">Open full page</a> · <a href="round-1/walnut-and-glass/template.html">Blank template</a></p>
+      <a class="frame" href="round-1/walnut-and-glass/" tabindex="-1" aria-hidden="true"><iframe src="round-1/walnut-and-glass/" title="" scrolling="no" tabindex="-1"></iframe></a>
+    </li>
+    <li class="card">
+      <h3>2. Owner's Manual</h3>
+      <p>From the Owner's Manual concept: sage, thin type, monospace labels, headings in the margin like a printed manual. One column, no sidebar.</p>
+      <p><a href="round-1/owners-manual/">Open full page</a> · <a href="round-1/owners-manual/template.html">Blank template</a></p>
+      <a class="frame" href="round-1/owners-manual/" tabindex="-1" aria-hidden="true"><iframe src="round-1/owners-manual/" title="" scrolling="no" tabindex="-1"></iframe></a>
+    </li>
+    <li class="card">
+      <h3>3. Gallery White</h3>
+      <p>Like an exhibition catalog: a large serif title across the top, a big photo below it and Adam's quote as a feature.</p>
+      <p><a href="round-1/gallery-white/">Open full page</a> · <a href="round-1/gallery-white/template.html">Blank template</a></p>
+      <a class="frame" href="round-1/gallery-white/" tabindex="-1" aria-hidden="true"><iframe src="round-1/gallery-white/" title="" scrolling="no" tabindex="-1"></iframe></a>
+    </li>
+    <li class="card">
+      <h3>4. Logo Box</h3>
+      <p>The thin outline around the RAV logo, used for the whole page: black on white, ruled into cells, with a large title and photos running right to the lines.</p>
+      <p><a href="round-1/logo-box/">Open full page</a> · <a href="round-1/logo-box/template.html">Blank template</a></p>
+      <a class="frame" href="round-1/logo-box/" tabindex="-1" aria-hidden="true"><iframe src="round-1/logo-box/" title="" scrolling="no" tabindex="-1"></iframe></a>
+    </li>
+</ul>
+</section>
+<script>
+  /* Size the latest round's previews to the whole page, so the sections at the bottom are visible too */
+  document.querySelectorAll('.whole iframe').forEach(function (f) {
+    function fit() {
+      var d = f.contentDocument, r = d && d.querySelector('.rav');
+      if (!r) return;
+      var h = Math.ceil(r.getBoundingClientRect().height);
+      f.style.height = h + 'px';
+      f.parentNode.style.height = Math.ceil(h * f.getBoundingClientRect().width / f.offsetWidth) + 'px';
+    }
+    f.addEventListener('load', fit);
+    window.addEventListener('resize', fit);
+    fit();
+  });
+</script>
 </body>
 </html>
