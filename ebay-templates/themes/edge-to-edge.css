@@ -1,22 +1,24 @@
 /* Edge to Edge: white, with photos running to the page edges. Very large title, content in horizontal
    columns (no sidebar), soft warm-white bands for StereoBuyers and About us */
-.rav{--bg:#fff;--ink:#111110;--muted:#676662;--line:#deddd9;--mat:#f4f3ef;--pad:64px;padding:0 var(--pad);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
-.rav h1,.rav h2,.rav h3,.rav .brand{font-weight:500}
-.rav h2{font-size:34px;line-height:1.1;letter-spacing:-.03em;margin-bottom:30px}
-.rav h3{font-size:19px;line-height:1.25;letter-spacing:-.015em;margin-bottom:10px}
+.rav{--bg:#fff;--ink:#111110;--muted:#676662;--line:#deddd9;--mat:#f4f3ef;--pad:64px;padding:0 var(--pad);font-family:'Avenir Next',Avenir,'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.rav h3,.rav .brand{font-weight:500}
+/* Didot on Mac and iPhone, Bodoni or Sitka on Windows, Georgia elsewhere */
+.rav h1,.rav h2,.rav .buy h3,.rav .about .owner p{font-family:Didot,'Bodoni 72','Bodoni MT','Sitka Display',Georgia,serif;font-weight:400}
+.rav h2{font-size:40px;line-height:1.1;letter-spacing:-.018em;margin-bottom:30px}
+.rav h3{font-size:17px;line-height:1.35;letter-spacing:-.005em;margin-bottom:10px}
 /* bleed: run a block to the page edges */
 .rav .head,.rav .nav,.rav h1,.rav .hero,.rav .rest .sec:first-child,.rav .buy,.rav .about,.rav .foot{margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1)}
 .rav .hero,.rav .about,.rav .foot{background:var(--mat)}
 .rav .head{padding:30px var(--pad)}
 .rav .mark img{width:92px}
-.rav .brand{font-size:17px;letter-spacing:-.01em}
+.rav .brand{font-size:17px;letter-spacing:0}
 .rav .by{font-size:12px}
 .rav .label{display:none}
 .rav .nav{padding:0 var(--pad) 8px;border:0;font-size:13px}
 .rav .cols{display:flex;flex-direction:column}
 .rav .main,.rav .rest,.rav .side{display:contents}
 .rav .cols>*,.rav .main>*,.rav .rest>*,.rav .side>*{order:9}
-.rav .cols>h1{order:1;margin-top:0;margin-bottom:0;padding:72px var(--pad) 60px;font-size:clamp(46px,6.2vw,76px);line-height:1.02;letter-spacing:-.036em;text-wrap:balance}
+.rav .cols>h1{order:1;margin-top:0;margin-bottom:0;padding:72px var(--pad) 60px;font-size:clamp(46px,5.7vw,68px);line-height:1.04;letter-spacing:-.028em;text-wrap:balance}
 .rav .hero{order:2}
 .rav .asis{order:3}
 .rav .intro{order:4}
@@ -28,7 +30,7 @@
 .rav .hero img{width:100%;max-height:885px;object-fit:contain}
 .rav .hero img+span{width:100%;height:auto}
 .rav .asis{margin:56px 0 0;padding:26px 30px}
-.rav .intro{max-width:31em;margin:72px 0 0;font-size:25px;line-height:1.45;letter-spacing:-.018em}
+.rav .intro{max-width:31em;margin:72px 0 0;font-size:22px;line-height:1.55;letter-spacing:-.005em}
 .rav .sec{margin-top:88px}
 .rav .table{display:block;border:0}
 .rav .panel,.rav .panel:last-child{margin:0;padding:0;border:0}
@@ -40,7 +42,7 @@
 .rav .pol{padding:0;border:0}
 .rav .about{margin-top:96px;padding:88px var(--pad);border:0}
 .rav .about .owner h3{font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted)}
-.rav .about .owner p{font-size:36px;line-height:1.18;letter-spacing:-.03em;color:var(--ink)}
+.rav .about .owner p{font-size:38px;line-height:1.2;letter-spacing:-.018em;color:var(--ink)}
 .rav .foot{margin-top:0;padding:24px var(--pad) 34px;border-top:1px solid var(--line);font-size:13px}
 @media (min-width:861px){
 .rav .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 40px}
@@ -56,7 +58,7 @@
 .rav .panel.buy{display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .rav .buy img{height:400px;object-fit:cover}
 .rav .solid{padding:48px 64px}
-.rav .buy h3{font-size:34px;line-height:1.08;letter-spacing:-.032em;margin-bottom:16px}
+.rav .buy h3{font-size:40px;line-height:1.1;letter-spacing:-.018em;margin-bottom:16px}
 .rav .buy p{font-size:16px}
 .rav .pol{gap:0 40px}
 .rav .about{grid-template-columns:300px minmax(0,1fr);gap:0 72px;align-items:center}
@@ -73,15 +75,15 @@
 }
 @media (max-width:860px){
 .rav{--pad:20px;padding:0 var(--pad)}
-.rav h2{font-size:27px;margin-bottom:18px}
+.rav h2{font-size:31px;margin-bottom:18px}
 .rav .head{padding:18px var(--pad) 12px}
 .rav .mark img{width:76px}
 .rav .brand{font-size:16px}
 .rav .nav{padding:0 var(--pad)}
 .rav .cols{display:flex}
-.rav .cols>h1{padding:34px var(--pad) 28px;font-size:37px;line-height:1.04;letter-spacing:-.038em}
+.rav .cols>h1{padding:34px var(--pad) 28px;font-size:40px;line-height:1.06;letter-spacing:-.024em}
 .rav .asis{margin-top:28px;padding:20px}
-.rav .intro{margin-top:32px;font-size:20px}
+.rav .intro{margin-top:32px;font-size:19px}
 .rav .sec{margin-top:52px}
 .rav .table tbody{display:block}
 .rav .table tr{display:flex;border-top:1px solid var(--line)}
@@ -93,10 +95,10 @@
 .rav .grid .ph{width:100%;margin:0}
 .rav .side .panel.buy{margin-top:52px}
 .rav .solid{padding:28px var(--pad) 32px}
-.rav .buy h3{font-size:24px}
+.rav .buy h3{font-size:29px}
 .rav .about{margin-top:52px;padding:48px var(--pad)}
 .rav .about .owner{display:block}
 .rav .about .owner img{width:150px;margin-bottom:22px}
-.rav .about .owner p{font-size:25px}
+.rav .about .owner p{font-size:28px}
 .rav .foot{padding:20px var(--pad) 26px}
 }
