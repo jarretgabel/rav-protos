@@ -2,24 +2,28 @@
    big serif headings, and the owner's quote set as a feature */
 .rav{--bg:#fbfbf9;--ink:#141414;--muted:#666664;--line:#e2e1dd;--mat:#f0efea;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
 .rav h1,.rav h2,.rav h3,.rav .brand,.rav .owner p{font-family:'Cormorant Garamond',Garamond,'Palatino Linotype',Palatino,Georgia,serif;font-weight:400}
-.rav h1{font-size:clamp(44px,5.2vw,64px);line-height:1.02;letter-spacing:-.03em}
-.rav h2{font-size:52px;line-height:1;letter-spacing:-.03em;margin-bottom:26px}
-.rav .asis h2{font-size:30px;margin-bottom:10px}
-.rav h3{font-size:20px}
+.rav h1{font-size:48px;line-height:1.04;letter-spacing:-.025em}
+.rav h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px}
+/* the main photo is mounted like a framed print */
+.rav .hero{padding:16px;background:var(--mat)}
+.rav .asis h2{font-size:26px;margin-bottom:10px}
+.rav h3{font-size:19px}
+.rav .pack h3{font-size:25px;line-height:1.15}
 .rav .brand{font-size:24px}
 .rav .nav{border-bottom:0}
 .rav .intro{font-size:19px}
 .rav .panel.buy{border-color:var(--line)}
 .rav .owner p{font-style:italic;font-size:30px;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
 @media (min-width:861px){
-.rav{--ph:262px}
 .rav .cols{grid-template-columns:minmax(0,1fr) 320px}
-.rav .hero img{max-height:560px}
-.rav .hero img+span{height:auto;width:100%}
-.rav .cols>h1{margin:40px 0 36px;text-wrap:balance}
+.rav .hero img{max-height:426px}
+.rav .hero img[src$="-LINK"]+span{max-width:568px}
+.rav .cols>h1{margin:24px 0 26px}
 .rav .sec{margin-top:72px}
-.rav .grid .ph:first-child{flex:0 0 100%}
-.rav .grid .ph:first-child img,.rav .grid .ph:first-child span{height:640px}
+/* one feature photo, then three columns */
+.rav .grid{columns:3}
+.rav .grid .ph:first-child{column-span:all}
+.rav .grid .ph:first-child img{width:auto;max-height:813px;margin:0 auto}
 /* About us on a full-width tinted band, quote first */
 .rav .about{margin:72px -48px 0;padding:48px;background:var(--mat);border:0}
 .rav .owner{grid-column:1/-1;display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:64px;margin-bottom:44px}
@@ -31,7 +35,8 @@
 }
 @media (max-width:860px){
 .rav h1{font-size:32px}
-.rav h2{font-size:36px;margin-bottom:18px}
+.rav h2{font-size:28px;margin-bottom:16px}
+.rav .hero{padding:8px}
 .rav .brand{font-size:19px}
 .rav .owner p{font-size:20px}
 }

@@ -6,10 +6,13 @@
 .rav p:last-child{margin-bottom:0}
 .rav a{color:inherit;text-decoration:none}
 .rav a:hover{text-decoration:underline}
-.rav h1,.rav h2,.rav h3{margin:0;line-height:1.2;overflow-wrap:break-word}
+.rav h1,.rav h2,.rav h3{margin:0;line-height:1.2;overflow-wrap:break-word;text-wrap:balance}
 .rav h1{font-size:34px;line-height:1.15;margin:26px 0 20px}
 .rav h2{font-size:24px;margin:0 0 18px}
-.rav h3{font-size:18px;margin:0 0 6px}
+.rav h3{font-size:16px;margin:0 0 6px}
+/* the packing note leads the side column; the other notes stay quieter */
+.rav .pack h3{font-size:21px;line-height:1.25;margin-bottom:10px}
+.rav .panel.pack p{font-size:15px;color:var(--ink)}
 .rav img[src$="-LINK"]{display:none!important}
 .rav .head{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-bottom:18px}
 .rav .mark{display:flex;align-items:center;gap:20px}
@@ -28,12 +31,13 @@
 .rav .ph img{display:block;width:auto;height:auto;max-width:100%}
 .rav .ph span{display:none}
 .rav .ph img[src$="-LINK"]+span{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;max-width:100%;background:var(--mat);color:var(--muted)}
-.rav .hero img{max-height:460px}
-.rav .hero img+span{height:460px}
-.rav .grid{display:flex;flex-wrap:wrap;gap:18px}
-.rav .grid .ph{max-width:100%}
-.rav .grid img{height:var(--ph,399px);object-fit:contain;object-position:0 0}
-.rav .grid img+span{height:var(--ph,399px)}
+/* main photo: whole, centred, and short enough to show in full at 1366x768 */
+.rav .hero img{max-height:460px;margin:0 auto}
+.rav .hero img[src$="-LINK"]+span{width:100%;max-width:613px;margin:0 auto}
+/* two equal columns with clean edges, each photo at its own shape */
+.rav .grid{columns:2;column-gap:18px}
+.rav .grid .ph{break-inside:avoid;margin-bottom:18px}
+.rav .grid img,.rav .grid img+span{width:100%;height:auto}
 .rav .intro{margin-top:28px;max-width:38em;font-size:18px}
 .rav .sec{margin-top:52px}
 .rav .asis{margin-top:28px;padding:20px 24px;border:1px solid var(--ink)}
@@ -74,16 +78,35 @@
 .rav .mark img{width:84px}
 .rav .brand{font-size:17px}
 .rav .by{font-size:11px}
-.rav .nav{gap:0 16px;padding:5px 0;font-size:13px}
-.rav .nav a{padding:4px 0}
-.rav .cols,.rav .pol,.rav .about{display:block}
+.rav .nav{gap:0 18px;padding:0;font-size:14px}
+.rav .nav a{padding:10px 0}
+.rav .foot a{padding:10px 0;margin:0 24px 0 0}
+.rav .pol,.rav .about{display:block}
+/* one column: packing and listening room come right after the details table */
+.rav .cols{display:flex;flex-direction:column;align-items:stretch}
+.rav .main,.rav .rest,.rav .side{display:contents}
+.rav .cols>h1{order:1}
+.rav .hero{order:2}
+.rav .asis{order:3}
+.rav .intro{order:4}
+.rav .main .sec{order:5}
+.rav .pack{order:6}
+.rav .visit{order:7}
+.rav .rest .sec{order:8}
+.rav .rest .pol{order:9}
+.rav .rest .about{order:10}
+.rav .since{order:11}
+.rav .buy{order:12}
+.rav .new{order:13}
+.rav .pack,.rav .since{margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.rav .visit{margin:0;padding:0;border:0}
+.rav .hero img{max-height:none}
 .rav .intro{font-size:17px}
 .rav .sec{margin-top:40px}
-.rav .grid img,.rav .grid img+span{height:auto}
+.rav .grid{columns:1}
 .rav .table td:first-child{width:38%}
 .rav .pol,.rav .about{padding-top:26px}
 .rav .pol p{margin-bottom:14px;font-size:15px}
 .rav .owner{display:flex;gap:16px;margin-bottom:22px}
 .rav .owner img{width:96px;flex:none;align-self:flex-start;margin:0}
-.rav .side{margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
 }

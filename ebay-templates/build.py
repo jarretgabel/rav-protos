@@ -17,7 +17,7 @@ THEMES = {
 SAMPLES = {
     "MAIN-PHOTO-LINK": "records-tubes", "PHOTO-1-LINK": "seat", "PHOTO-2-LINK": "nagra-wall",
     "PHOTO-3-LINK": "res-laight", "PHOTO-4-LINK": "archive",
-    "OWNER-PHOTO-LINK": "adam", "GEAR-PHOTO-LINK": "detail-amps",
+    "OWNER-PHOTO-LINK": "adam", "GEAR-PHOTO-LINK": "leben",
     "LOGO-LINK": "logo.png",
 }
 
