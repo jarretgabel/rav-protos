@@ -2,10 +2,14 @@
    big serif headings, and the owner's quote set as a feature */
 .rav{--bg:#fbfbf9;--ink:#141414;--muted:#666664;--line:#e2e1dd;--mat:#f0efea;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
 .rav h1,.rav h2,.rav h3,.rav .brand,.rav .owner p{font-family:'Cormorant Garamond',Garamond,'Palatino Linotype',Palatino,Georgia,serif;font-weight:400}
-.rav h1{font-size:48px;line-height:1.04;letter-spacing:-.025em}
+.rav h1{font-size:46px;line-height:1.04;letter-spacing:-.025em}
 .rav h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px}
-/* the main photo is mounted like a framed print */
-.rav .hero{padding:16px;background:var(--mat)}
+/* the main photo fills its column, lined up with the title and text; tall photos stay whole */
+.rav .hero img{margin:0}
+.rav .hero img[src$="-LINK"]+span{max-width:none}
+/* every other table row shaded */
+.rav .table td,.rav .table td:first-child{padding:11px 14px;border-top:0}
+.rav .table tr:nth-child(odd) td{background:var(--mat)}
 .rav .asis h2{font-size:26px;margin-bottom:10px}
 .rav h3{font-size:19px}
 .rav .pack h3{font-size:25px;line-height:1.15}
@@ -15,10 +19,10 @@
 .rav .panel.buy{border-color:var(--line)}
 .rav .owner p{font-style:italic;font-size:30px;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
 @media (min-width:861px){
-.rav .cols{grid-template-columns:minmax(0,1fr) 320px}
-.rav .hero img{max-height:426px}
-.rav .hero img[src$="-LINK"]+span{max-width:568px}
-.rav .cols>h1{margin:24px 0 26px}
+.rav .cols{grid-template-columns:minmax(0,1fr) 360px}
+.rav .hero img{max-height:501px}
+.rav .head{padding-bottom:14px}
+.rav .cols>h1{margin:12px 0 18px}
 .rav .sec{margin-top:72px}
 /* one feature photo, then three columns */
 .rav .grid{columns:3}
@@ -36,7 +40,6 @@
 @media (max-width:860px){
 .rav h1{font-size:32px}
 .rav h2{font-size:28px;margin-bottom:16px}
-.rav .hero{padding:8px}
 .rav .brand{font-size:19px}
 .rav .owner p{font-size:20px}
 }
