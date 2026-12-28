@@ -11,7 +11,6 @@ THEMES = {
     "walnut-and-glass": "Walnut & Glass",
     "gallery-white": "Gallery White",
     "logo-box": "Logo Box",
-    "edge-to-edge": "Edge to Edge",
 }
 # Preview-only photos. The real template keeps the *-LINK placeholders.
 SAMPLES = {
