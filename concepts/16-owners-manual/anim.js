@@ -27,6 +27,10 @@
 
   // Reveal once, as each element comes into view
   var targets = all(".rv, .rv-img, .rv-line");
+  // The opening is the first screen: show all of it on load, including what sits at the bottom edge
+  var first = targets.filter(function (el) { return el.closest(".opening"); });
+  targets = targets.filter(function (el) { return first.indexOf(el) < 0; });
+  requestAnimationFrame(function () { requestAnimationFrame(function () { first.forEach(function (el) { el.classList.add("in"); }); }); });
   if (!("IntersectionObserver" in window)) { targets.forEach(function (el) { el.classList.add("in"); }); return; }
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });

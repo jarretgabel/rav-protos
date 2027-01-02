@@ -93,14 +93,18 @@ h2 { font-size: calc(clamp(30px, 3.2vw, 50px) * var(--d-scale)); }
 .drawer nav a { display: block; font-family: var(--display); font-weight: var(--d-weight); font-size: calc(34px * var(--d-scale)); letter-spacing: var(--d-track); padding: 12px 0; border-bottom: 1px solid var(--line); }
 
 /* ---------- Title page ---------- */
-.title { max-width: var(--max); margin: 0 auto; padding: clamp(64px, 9vw, 150px) var(--side) clamp(48px, 6vw, 96px); text-align: center; display: flex; flex-direction: column; align-items: center; }
-.title-logo { width: clamp(150px, 15vw, 220px); filter: var(--logo-filter); margin-bottom: clamp(40px, 5vw, 72px); }
-.title h1 { font-size: calc(clamp(44px, 6.4vw, 104px) * var(--d-scale)); text-wrap: balance; }
-.title-d { margin-top: 28px; max-width: 36em; color: var(--muted); font-size: 18px; text-wrap: balance; }
+/* The opening fills the first screen. The photograph takes the height the words leave, so the window never cuts it off. */
+.opening { min-height: calc(100vh - var(--hdr)); min-height: calc(100svh - var(--hdr)); display: flex; flex-direction: column; padding-bottom: clamp(16px, 3vh, 32px); }
+.title { width: 100%; max-width: var(--max); margin: 0 auto; padding: clamp(24px, 4.5vh, 72px) var(--side) clamp(20px, 3.5vh, 48px); text-align: center; display: flex; flex-direction: column; align-items: center; }
+.title-logo { width: clamp(110px, 15vh, 180px); filter: var(--logo-filter); margin-bottom: clamp(18px, 3vh, 44px); }
+.title h1 { font-size: calc(clamp(36px, min(5vw, 7vh), 84px) * var(--d-scale)); text-wrap: balance; }
+.title-d { margin-top: clamp(14px, 2vh, 24px); max-width: 44em; color: var(--muted); font-size: 18px; text-wrap: balance; }
 
-.plate { padding: 0 var(--side); max-width: calc(var(--max) + 2 * var(--side)); margin: 0 auto; }
+.plate { --ratio: 2; --cap: 36px; container-type: size; flex: 1 0 260px; width: 100%; max-width: calc(var(--max) + 2 * var(--side)); margin: 0 auto; }
+.plate-fit { width: min(100cqw - 2 * var(--side), (100cqh - var(--cap)) * var(--ratio)); margin: 0 auto; }
 .plate-img { overflow: hidden; }
-.plate img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; filter: var(--photo); }
+/* 57%: keeps both speakers whole, feet included */
+.plate img { width: 100%; aspect-ratio: var(--ratio); object-fit: cover; object-position: 50% 57%; filter: var(--photo); }
 .plate figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 12px; }
 
 /* ---------- Press ---------- */
@@ -204,7 +208,8 @@ h2 { font-size: calc(clamp(30px, 3.2vw, 50px) * var(--d-scale)); }
   .entry-d, .entry-go, .entry-img { grid-column: 1 / -1; grid-row: auto; }
   .entry-go { flex-wrap: wrap; }
   .entry-img img { width: 100%; aspect-ratio: 16 / 9; }
-  .plate img { aspect-ratio: 4 / 3; }
+  .plate { --ratio: 1.3333; }
+  .title-d { font-size: 16px; }
   .plate figcaption span:last-child { display: none; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .spec div { grid-template-columns: 1fr; gap: 2px; }
